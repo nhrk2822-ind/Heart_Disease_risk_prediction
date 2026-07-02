@@ -1,0 +1,27 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Data (avoid committing large/raw datasets - keep only a small sample or instructions)
+data/*.csv
+data/*.data
+!data/README.md
+
+# OS / editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Environment variables
+.env
+data/heart.csv
